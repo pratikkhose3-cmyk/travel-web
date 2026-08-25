@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JP Holidays | MICE, Corporate Trips &amp; Holiday Packages</title>
+  <meta name="description" content="JP Holidays, a unit of Blixera Events Pvt. Ltd, offers MICE, corporate group trips, domestic and international holiday packages.">
+  
+<link rel="stylesheet" href="styles.css"></head>
+<body style="cursor: crosshair;">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <p>Luxury MICE, Corporate Trips &amp; Holiday Packages</p>
+      <div>
+        <a href="tel:9876543210">Call: +91 98765 43210</a>
+        <a href="https://wa.me/919876543210" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span>JP Holidays</span>
+        <small class="sub-text">A Unit of Blixera Events Pvt. Ltd</small>
+      </a>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#mice">MICE</a></li>
+        <li><a href="#corporate">Corporate Trips</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#contact">Enquiry</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Meetings • Incentives • Conferences • Exhibitions</p>
+        <h1>Luxury MICE &amp; Travel Experiences for Corporate and Group Journeys</h1>
+        <p class="hero-subtitle">
+          JP Holidays creates premium corporate events, group trips, domestic holidays and international packages for Kashmir, Ladakh, Himachal, Chardham Yatra, Sikkim, Kerala, Ooty, Munnar and many more destinations.
+        </p>
+        <div class="hero-actions">
+          <a href="#packages" class="btn primary">Explore Packages</a>
+          <a href="#contact" class="btn outline">Get Custom Quote</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Quick Enquiry</h3>
+        <form id="quickForm">
+          <input type="text" id="quickName" placeholder="Your Name" required="">
+          <input type="tel" id="quickPhone" placeholder="Phone Number" required="">
+          <select id="quickService">
+            <option>MICE Event</option>
+            <option>Corporate Group Trip</option>
+            <option>Domestic Holiday</option>
+            <option>International Holiday</option>
+          </select>
+          <button type="submit">Send on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div><strong>500+</strong><span>Trips &amp; Events</span></div>
+      <div><strong>50+</strong><span>Destinations</span></div>
+      <div><strong>24/7</strong><span>Travel Support</span></div>
+      <div><strong>100%</strong><span>Customized Packages</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="mice">
+    <div class="container">
+      <div class="section-title">
+        <p>Business Travel Experts</p>
+        <h2>MICE Services</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card"><h3>Meetings</h3><p>Board meetings, dealer meets, sales meetings, leadership gatherings and product launches.</p></article>
+        <article class="service-card"><h3>Incentives</h3><p>Employee reward tours, team outings, international incentive travel and luxury retreats.</p></article>
+        <article class="service-card"><h3>Conferences</h3><p>Venue, accommodation, AV setup, branding, registration and delegate management.</p></article>
+        <article class="service-card"><h3>Exhibitions</h3><p>Trade shows, stalls, logistics, branding, travel, accommodation and guest coordination.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-soft" id="corporate">
+    <div class="container split">
+      <div>
+        <p class="eyebrow dark-text">Corporate Group Trips</p>
+        <h2>Domestic &amp; International Corporate Travel Planning</h2>
+        <p>
+          We manage complete corporate group trips including itinerary planning, hotel booking, transportation, flights, sightseeing, team activities, gala dinner and event coordination.
+        </p>
+        <ul class="check-list">
+          <li>Customized company group packages</li>
+          <li>Team-building and adventure activities</li>
+          <li>Hotel, transport and meal planning</li>
+          <li>Conference and award night support</li>
+          <li>Domestic and international destinations</li>
+        </ul>
+      </div>
+      <div class="image-box"></div>
+    </div>
+  </section>
+
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-title">
+        <p>Dynamic Packages</p>
+        <h2>Holiday &amp; Corporate Packages</h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="domestic">Domestic</button>
+        <button class="filter" data-filter="international">International</button>
+        <button class="filter" data-filter="mice">MICE</button>
+        <button class="filter" data-filter="yatra">Yatra</button>
+      </div>
+
+      <div class="package-grid" id="packageGrid"><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1598091383021-15ddea10925d?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>4N/5D</span><span>Family / Group</span></div>
+          <h3>Kashmir Holiday Package</h3>
+          <p>Srinagar, Gulmarg, Pahalgam and Sonmarg with hotel, meals and sightseeing.</p>
+          <button class="enquire" onclick="packageEnquiry('Kashmir Holiday Package')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1581793746485-04698e79a4e8?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>5N/6D</span><span>Adventure</span></div>
+          <h3>Ladakh Adventure Trip</h3>
+          <p>Leh, Nubra, Pangong and local sightseeing for groups and corporate teams.</p>
+          <button class="enquire" onclick="packageEnquiry('Ladakh Adventure Trip')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>5N/6D</span><span>Group</span></div>
+          <h3>Himachal Group Tour</h3>
+          <p>Shimla, Manali, Kasol and Dharamshala packages for groups and families.</p>
+          <button class="enquire" onclick="packageEnquiry('Himachal Group Tour')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1626014303757-6366ef55c4ab?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>9N/10D</span><span>Pilgrimage</span></div>
+          <h3>Chardham Yatra</h3>
+          <p>Yamunotri, Gangotri, Kedarnath and Badrinath yatra arrangements.</p>
+          <button class="enquire" onclick="packageEnquiry('Chardham Yatra')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>6N/7D</span><span>Leisure</span></div>
+          <h3>Sikkim &amp; Darjeeling</h3>
+          <p>Gangtok, Nathula, Pelling and Darjeeling with scenic hotel stays.</p>
+          <button class="enquire" onclick="packageEnquiry('Sikkim &amp; Darjeeling')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>6N/7D</span><span>Leisure</span></div>
+          <h3>Kerala Experience</h3>
+          <p>Munnar, Thekkady, Alleppey houseboat and Kochi for family and group tours.</p>
+          <button class="enquire" onclick="packageEnquiry('Kerala Experience')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1560439514-4e9645039924?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>5N/6D</span><span>Hills</span></div>
+          <h3>Ooty &amp; Munnar Trip</h3>
+          <p>Beautiful hill station package covering Ooty, Coonoor and Munnar.</p>
+          <button class="enquire" onclick="packageEnquiry('Ooty &amp; Munnar Trip')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>4N/5D</span><span>MICE</span></div>
+          <h3>Dubai Corporate Incentive</h3>
+          <p>Dubai city tour, desert safari, gala dinner, hotel and corporate activities.</p>
+          <button class="enquire" onclick="packageEnquiry('Dubai Corporate Incentive')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>5N/6D</span><span>Group</span></div>
+          <h3>Thailand Group Package</h3>
+          <p>Bangkok, Pattaya, Phuket and Krabi group packages with sightseeing.</p>
+          <button class="enquire" onclick="packageEnquiry('Thailand Group Package')">Enquire Now</button>
+        </div>
+      </article><article class="package-card">
+        <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div>
+        <div class="package-content">
+          <div class="package-meta"><span>Custom</span><span>Corporate</span></div>
+          <h3>MICE Conference Package</h3>
+          <p>Venue, stay, travel, registration desk, AV setup, branding and hospitality.</p>
+          <button class="enquire" onclick="packageEnquiry('MICE Conference Package')">Enquire Now</button>
+        </div>
+      </article></div>
+    </div>
+  </section>
+
+  <section class="section bg-dark" id="destinations">
+    <div class="container">
+      <div class="section-title light-title">
+        <p>Travel Destinations</p>
+        <h2>Domestic &amp; International Places We Cover</h2>
+      </div>
+      <div class="destination-tags" id="destinationTags"><span>Kashmir</span><span>Ladakh</span><span>Himachal</span><span>Chardham Yatra</span><span>Sikkim</span><span>Kerala</span><span>Ooty</span><span>Munnar</span><span>Goa</span><span>Rajasthan</span><span>Andaman</span><span>Dubai</span><span>Thailand</span><span>Singapore</span><span>Malaysia</span><span>Bali</span><span>Vietnam</span><span>Sri Lanka</span></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <h2>Want a Custom Package for Your Group?</h2>
+      <p>Send your destination, number of pax and travel date. Our team will share the best quote.</p>
+      <a href="https://wa.me/919876543210?text=Hello%20JP%20Holidays%2C%20I%20want%20a%20custom%20travel%20package." target="_blank" class="btn primary">Chat on WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow dark-text">Contact Us</p>
+        <h2>JP Holidays</h2>
+        <h4>A Unit of Blixera Events Pvt. Ltd</h4>
+        <p><strong>Phone:</strong> <a href="tel:9876543210">+91 98765 43210</a></p>
+        <p><strong>Email:</strong> <a href="mailto:jpholidays@gmail.com">jpholidays@gmail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://www.jpholidays.in">www.jpholidays.in</a></p>
+        <p><strong>Address:</strong> 406, 4th Floor Navrang Arcade, Next to Alok Hotel, Gokhale Road, Thane West, Mumbai, Maharashtra 400602</p>
+      </div>
+
+      <form class="enquiry-form" id="enquiryForm">
+        <input type="text" id="name" placeholder="Full Name" required="">
+        <input type="tel" id="phone" placeholder="Phone Number" required="">
+        <input type="email" id="email" placeholder="Email Address">
+        <select id="service">
+          <option>MICE</option>
+          <option>Corporate Group Trip</option>
+          <option>Domestic Holiday Package</option>
+          <option>International Holiday Package</option>
+          <option>Chardham Yatra</option>
+        </select>
+        <input type="text" id="destination" placeholder="Destination">
+        <textarea id="message" placeholder="Travel date, number of pax, budget and requirements"></textarea>
+        <button type="submit">Send Enquiry on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <p>© 2026 JP Holidays. All Rights Reserved.</p>
+      <p>A Unit of Blixera Events Pvt. Ltd</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+<canvas id="Woblo-inspector-canvas" width="1368" height="847" style="position: fixed; top: 0px; left: 0px; width: 100vw; height: 100vh; pointer-events: none; z-index: 2147483646;"></canvas><div id="Woblo-tooltip" style="position: fixed; pointer-events: none; z-index: 2147483647; background: rgb(255, 255, 255); color: rgb(68, 64, 60); font-family: -apple-system, BlinkMacSystemFont, Inter, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 11px; padding: 0px; border-radius: 8px; border: 1px solid rgb(231, 229, 228); box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px; max-width: 260px; display: none; overflow: hidden;"></div></body></html>
